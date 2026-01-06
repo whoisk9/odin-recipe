@@ -1,0 +1,31 @@
+body{
+     background-color: rgb(255, 223, 247);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+   
+    font-size: 1.2rem;
+}
+h1,h4,h5{
+    
+    color: rgb(105, 30, 30);
+    text-decoration: wavy underline rgb(255, 153, 204);
+}
+h1{
+    
+    text-align: center;
+   
+}
+img{
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+    
+}
+.container{
+    background-color: rgb(255, 248, 239);
+   padding: 20px;
+    margin-bottom: 20px;
+}
